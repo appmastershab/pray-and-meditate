@@ -1,0 +1,11 @@
+{
+  "name": "Pray and Meditate with Harrell",
+  "short_name": "Harrell",
+  "start_url": "/pray-and-meditate/",
+  "scope": "/pray-and-meditate/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17120d",
+  "theme_color": "#17120d",
+  "icons": [{ "src": "/pray-and-meditate/icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
